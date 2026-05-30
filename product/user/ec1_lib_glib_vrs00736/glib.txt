@@ -1,0 +1,10 @@
+**** 2.3.0 ****
+8.11.13  - FK: Updated 'versions.c' for own version of sprintf - 'rtos_sprintf'.
+         - JD: Updated 'crc16.c' for big endian, added 'crc32.c'.
+21.10.13 - JN: Pøidána podpora pro RTOS CARMEN v 'delay.c', úprava v 'mathh.h'.	
+
+**** 2.1.0 ****
+3.12.12  - FK: Rozsireni rozsahu tabulkove odmocniny 'math_sqrt_tab.c'.
+27.11.12 - JN: VERSION: Pridany nove funkce 'versionPack2' a 'versionUnpack2' pro prevody verzi dle nove smernice z binarni (U32) do
+           textove podoby (1.2.3-b) a naopak.
+

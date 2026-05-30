@@ -1,0 +1,14 @@
+date: 2024/4/03
+author: liuguangyu
+1.优化ARM sdio采样底层接口函数fpga_aio_getvc
+2.添加PHM_AI_GetVc中间层函数处理AI采样计算转化
+3.重新优化工程编译架构
+
+date: 2024/3/12
+author: liuguangyu
+1.深3健康管理系统应用APP开发工程首次提交
+
+
+
+
+

@@ -1,0 +1,31 @@
+
+**** 4.0.1 ****
+7.2.14   - FK: INIT: Added erasing of dis32 mem flags to function.
+6.2.14   - FK: Second sampling routine - fixed some bugs.
+
+**** 4.0.0 ****
+4.11.13  - JD: Pridan prepinac 'CPUTYPE_ARM_R4_WORKAROUND_DEVICE_B064' pro korekci HW chyby ARM TMS570 (instrukce STM.. pro externi pamet).
+11.10.13 - FK: Upravy pro big endian (ARM_R4).
+         - FK: Zmena rozhranni pro zadavani definice velicin pro rychly zaznam - post morte (v dis32_def.h) - zruseno zadavani
+           delky a sjednoceno zadavani typu jako u zbyvajicich sekci souboru dis32_def.h.
+11.9.13  - #3774 FK: Osetreno prepsani posledni udalosti pri vzniku falesne udalosti behem vypinani 24V.
+8.9.13   - #6321 FK: Oprava zpozdeni okamziteho zastaveni vzorkovani.
+
+**** 3.41.2 ****
+12.3.13  - FK: Oprava mazani pameti ve funkci 'dis32ArchiveClear' a jejich deti 'dis32SetArchiveClear' - v nekterych variantach
+           podminenych prekladu bylo mazani nefunkcni.
+
+
+Zaèlenìní knihovny do projektu:
+******************************* 
+
+
+TODO:
+
+- Pakovany ChR buffer - napr. typy I8, I32, F64, I16 zaberou 1, 4, 8, 2 byty na offsetech 0, 1, 5, 13, tj. celkem 15 bytu. Podpora pro 64bit typy.
+- Staticky graf - podpora pro 64bit typy.
+- Dobeh vzorku (DIS_DobehVzorku) je ted U16 - predelat na U32 + vsechny souvisejici promenne.
+- Zakladni perioda vzorkovani (_DIS_VzBasicTime) je v [10us] a je U16 - predelat na F32 v [us].
+- Pridat uzivatelsky zaznam udalosti na prikaz z DisMon (nutno upravit i DisMon).
+- Dodelat nahrati (obnoveni) defaultni sady - nutne zmeny i v DisMon.
+
